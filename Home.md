@@ -1,1 +1,4 @@
-Welcome to the co2-measure wiki!
+# CO2測定システム
+
+# 概要
+- ラズパイにCO2センサーを取り付け、ある閾値に従い対応するLEDランプが点灯する
