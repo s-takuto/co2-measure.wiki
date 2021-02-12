@@ -8,4 +8,13 @@
   - 2000ppm以上(警告)：赤
 
 
+# ラズパイ4　使用メモ
+## GPIOの確認方法
+- [GPIOのピンアウト図](https://www.raspberrypi.org/documentation/usage/gpio/)
+- ラズパイ上で以下のコマンドを叩く  
+  `pinout`
+
 # 参考ページ
+- [Raspberry PiのGPIOを使って電子工作を楽しむ](https://qiita.com/msrks/items/7de29c4294ce677e05a0)
+- [virtualenv 基本コマンド使い方](https://qiita.com/th1209/items/84f21a4499548b34ec91)
+- [pyenvが必要かどうかフローチャート](https://qiita.com/shibukawa/items/0daab479a2fd2cb8a0e7)
