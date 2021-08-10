@@ -8,10 +8,18 @@
   - 2000ppm以上(警告)：赤
 
 
+# 設計メモ
+## MH-Z19Bの接続方法
+- ラズパイ -> MH-Z19B
+  - 5V(4ピン) -> Vin
+  - GND(14ピン) -> GND
+  - TXD(8ピン) -> RXD
+  - RXD(10ピン) -> TXD
+
 # ラズパイ4　使用メモ
 ## GPIOの確認方法
 - [GPIOのピンアウト図](https://www.raspberrypi.org/documentation/usage/gpio/)
-- ラズパイ上で以下のコマンドを叩く  
+- ラズパイ上で以下のコマンドを叩く
   `pinout`
 
 # 参考ページ
